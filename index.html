@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andy Jäckel - Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-animation"></div>
+
+    <header class="hero-section">
+        <div class="hero-content">
+
+            <h1>Hallo, ich bin <span class="gradient-text">Andy Jäckel</span></h1>
+            <p class="typing-container"><span id="typing-text"></span><span class="cursor">|</span></p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn primary">Kontaktieren</a>
+                <a href="#projects" class="btn secondary">Projekte ansehen</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="grid-container">
+        <!-- Bento Grid Section: About & Stats -->
+        <div class="bento-item about-card">
+            <div class="profile-frame">
+                <img src="profilbild.jpg" alt="Andy Jäckel" class="hero-img">
+            </div>
+            <h2>Über mich</h2>
+            <p>IT Fachinformatiker für Anwendungsentwicklung (i.Umschulung) mit einer Leidenschaft für moderne
+                Web-und Technologien auch GUI´s.</p>
+        </div>
+        <div class="bento-item stat-card stat-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Standort</h3>
+            <p>Schrecksbach, DE</p>
+        </div>
+        <div class="bento-item stat-card stat-age">
+            <i class="fas fa-birthday-cake"></i>
+            <h3>Alter</h3>
+            <p>48 Jahre</p>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="bento-item skills-card large">
+            <h2><i class="fas fa-code"></i>Stack</h2>
+            <div class="separator-line"></div>
+            <div class="open-book-icon">
+                <div class="page left-page"></div>
+                <div class="page right-page"></div>
+            </div>
+
+            <p>"Eine Ehrliche Selbsteinschätzung"</p>
+            <div class="skills-chart-container">
+
+                <!-- KI work: 5 Bücher -->
+                <div class="skill-column">
+                    <div class="skill-tooltip">KI work</div>
+                    <div class="book-stack">
+                        <div class="book book-1"></div>
+                        <div class="book book-1"></div>
+                        <div class="book book-2"></div>
+                        <div class="book book-1"></div>
+                        <div class="book book-2"></div>
+                        <div class="book book-3"></div>
+                        <div class="book book-3"></div>
+                    </div>
+                    <span class="skill-label">KIwork</span>
+                </div>
+                <!-- Java: 5 Bücher -->
+                <div class="skill-column">
+                    <div class="skill-tooltip">Java</div>
+                    <div class="book-stack">
+                        <div class="book book-3"></div>
+                        <div class="book book-4"></div>
+                        <div class="book book-1"></div>
+                        <div class="book book-2"></div>
+                        <div class="book book-3"></div>
+                    </div>
+                    <span class="skill-label">Java</span>
+                </div>
+
+                <!-- MariaDB: 4 Bücher -->
+                <div class="skill-column">
+                    <div class="skill-tooltip">MariaDB</div>
+                    <div class="book-stack">
+                        <div class="book book-5"></div>
+                        <div class="book book-3"></div>
+                        <div class="book book-4"></div>
+                        <div class="book book-5"></div>
+                    </div>
+                    <span class="skill-label">MariaDB</span>
+                </div>
+
+                <!-- CSS: 4 Bücher -->
+                <div class="skill-column">
+                    <div class="skill-tooltip">CSS3</div>
+                    <div class="book-stack">
+                        <div class="book book-1"></div>
+                        <div class="book book-1"></div>
+                        <div class="book book-2"></div>
+                        <div class="book book-1"></div>
+                        <div class="book book-3"></div>
+                        <div class="book book-4"></div>
+
+                    </div>
+                    <span class="skill-label">CSS3</span>
+                </div>
+                <!-- HTML: 4 Bücher -->
+                <div class="skill-column">
+                    <div class="skill-tooltip">HTML5</div>
+                    <div class="book-stack">
+                        <div class="book book-5"></div>
+                        <div class="book book-2"></div>
+                        <div class="book book-1"></div>
+                        <div class="book book-1"></div>
+                        <div class="book book-3"></div>
+                        <div class="book book-4"></div>
+                        <div class="book book-1"></div>
+                    </div>
+                    <span class="skill-label">HTML5</span>
+                </div>
+                <!-- MS Office: 4 Bücher -->
+                <div class="skill-column">
+                    <div class="skill-tooltip">Office</div>
+                    <div class="book-stack">
+                        <div class="book book-2"></div>
+                        <div class="book book-5"></div>
+                        <div class="book book-2"></div>
+                        <div class="book book-3"></div>
+                        <div class="book book-4"></div>
+                        <div class="book book-1"></div>
+                    </div>
+                    <span class="skill-label">Office</span>
+                </div>
+
+                <!-- creativ: 3 Bücher -->
+                <div class="skill-column">
+                    <div class="skill-tooltip">Creativ</div>
+                    <div class="book-stack">
+                        <div class="book book-3"></div>
+                        <div class="book book-5"></div>
+                        <div class="book book-5"></div>
+                        <div class="book book-2"></div>
+                        <div class="book book-2"></div>
+                        <div class="book book-4"></div>
+                        <div class="book book-1"></div>
+                    </div>
+                    <span class="skill-label">Creativ</span>
+                </div>
+
+                <!-- Englisch: 3 Bücher -->
+                <div class="skill-column">
+                    <div class="skill-tooltip">English</div>
+                    <div class="book-stack">
+                        <div class="book book-4"></div>
+                        <div class="book book-1"></div>
+                        <div class="book book-3"></div>
+                        <div class="book book-5"></div>
+                    </div>
+                    <span class="skill-label">English</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- GitHub Projects Section -->
+        <div class="bento-item github-card large" id="projects">
+            <div class="card-header">
+                <h2><i class="fab fa-github"></i> GitHub Projekte</h2>
+                <div class="github-controls">
+                    <input type="text" id="github-username" placeholder="GitHub Username..." value="Bumbelbee1978">
+                    <button id="load-github" class="icon-btn"><i class="fas fa-sync"></i></button>
+                </div>
+            </div>
+            <div id="github-repos" class="repo-grid">
+                <!-- Repos wil be loaded here -->
+                <div class="repo-placeholder">Lade Repositories...</div>
+            </div>
+        </div>
+
+        <!-- Interactive Timeline -->
+        <section class="timeline-section full-width">
+            <h2><i class="fas fa-history"></i> Werdegang</h2>
+            <div class="timeline-container">
+
+                <div class="timeline-entry open" data-date="01/2025 – Heute">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Umschulung zum IT Fachinformatiker</h3>
+                        <h4>EVB Kassel</h4>
+                        <p class="details">Fachrichtung Anwendungsentwicklung. Einstieg in die Welt der
+                            Softwareentwicklung, Programmierung und Datenbanken.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-entry" data-date="04/2023 – 02/2024">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Sicherheitsmitarbeiter</h3>
+                        <h4>All Service</h4>
+                        <p class="details">Ferrero Stadtallendorf</p>
+                        <p class="details">Objektschutz und Sicherheitsdienstleistungen im Industriellen Umfeld.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-entry" data-date="05/2018 – 03/2023">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Sicherheitsmitarbeiter</h3>
+                        <h4>Gegenbauer Sicherheitsdienst GmbH</h4>
+                        <p class="details">Einsatz im Messeturm Frankfurt & Revierdienst. Bewachung, Intervention
+                            und
+                            Objektschutz.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-entry" data-date="01/2006 – 05/2017">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Sicherheit & Service</h3>
+                        <h4>WISAG Sicherheitsdienste Hessen</h4>
+                        <p class="details">
+                            <strong>07/2015 – 05/2017:</strong> Hilfspolizist Stadt Frankfurt a.M.<br>
+                            <strong>03/2007 – 06/2015:</strong> Revierfahrer & Intervention<br>
+                            <strong>01/2006 – 03/2007:</strong> Umstrukturierung der Hauseigenen Kleiderkammer
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-entry" data-date="Vor 2006 sowie Schulisches">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Schulische & Berufliche Ausbildung</h3>
+                        <h4>Verschiedene Stationen</h4>
+                        <p class="details">
+                            <strong>1999 - 2000:</strong> Ausbildung zum Friseur (BBZ Marburg)<br>
+                            <strong>1994 - 1996:</strong> Ausbildung zum Damenschneider (BBW Arolsen / Staatstheater
+                            Kassel)<br>
+                            <strong>1984 - 1994:</strong> Hauptschulabschluss (Steinwaldschule, Neukirchen)<br><br>
+                            <em>Weitere Tätigkeiten:</em> Servicemitarbeiter (Gastronomie), Citystreife,
+                            Interventionskraft, Gartenlandschaftsbau.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Footer -->
+        <footer class="contact-footer full-width" id="contact">
+            <h2>Kontakt aufnehmen</h2>
+            <div class="contact-links">
+                <a href="mailto:mail@andy-jaeckel.de"><i class="fas fa-envelope"></i>
+                    mail@andy-jaeckel.de</a>
+                <!-- Phone <a href="tel:015221517843"><i class="fas fa-phone"></i> +49 152 21517843</a>
+                <a href="#"><i class="fas fa-home"></i> 34637 Schrecksbach</a>-->
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
